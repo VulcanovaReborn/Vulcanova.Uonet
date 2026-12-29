@@ -77,11 +77,7 @@ namespace Vulcanova.Uonet.Api.Auth
     public class YearEnd
     {
         public long Timestamp { get; set; }
-        // FIXME: Breaks serializer
-        // public DateTimeOffset Date { get; set; }
         public string DateDisplay { get; set; }
-        // FIXME: Breaks serializer
-        // public DateTimeOffset Time { get; set; }
     }
 
     public class Login
@@ -147,11 +143,5 @@ namespace Vulcanova.Uonet.Api.Auth
         public string Patron { get; set; }
         public string DisplayName { get; set; }
         public Guid SchoolTopic { get; set; }
-    }
-
-    public class Status
-    {
-        public int Code { get; set; }
-        public string Message { get; set; }
     }
 }

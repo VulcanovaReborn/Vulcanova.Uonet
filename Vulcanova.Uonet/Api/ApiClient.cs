@@ -65,12 +65,7 @@ namespace Vulcanova.Uonet.Api
 
             if (responseMessage.Content.Headers.ContentType is { MediaType: "text/html" } or null)
             {
-                if (content.Contains("<title>Przerwa techniczna</title>"))
-                {
-                    throw new MaintenanceBreakException(content);
-                }
-
-                throw new UnexpectedApiResponseException(content);
+                throw new UnexpectedApiResponseException();
             }
 
             var result = JsonSerializer.Deserialize<ApiResponse<TResponse>>(content);

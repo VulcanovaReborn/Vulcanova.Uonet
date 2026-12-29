@@ -10,24 +10,16 @@ namespace Vulcanova.Uonet.Api.Lessons
         public List<object> Collection { get; set; }
         public DateTimeInfo DateModify { get; set; }
         public DateTimeInfo Day { get; set; }
-        public Distribution Distribution { get; set; }
         public string GlobalKey { get; set; }
-        public string GroupDefinition { get; set; }
         public int Id { get; set; }
         public JustificationStatus? JustificationStatus { get; set; }
         public string LessonClassGlobalKey { get; set; }
         public int LessonClassId { get; set; }
         public int LessonId { get; set; }
         public int LessonNumber { get; set; }
-        public object Note { get; set; }
         public PresenceType PresenceType { get; set; }
-        public object PublicResources { get; set; }
-        public object RemoteResources { get; set; }
-        public bool Replacement { get; set; }
         public Subject Subject { get; set; }
-        public Teacher TeacherMod { get; set; }
         public Teacher TeacherPrimary { get; set; }
-        public Teacher TeacherSecondary { get; set; }
         public TimeSlot TimeSlot { get; set; }
         public string Topic { get; set; }
         public bool Visible { get; set; }
@@ -41,11 +33,9 @@ namespace Vulcanova.Uonet.Api.Lessons
         public string CategoryName { get; set; }
         public int Id { get; set; }
         public bool Late { get; set; }
-        public bool LegalAbsence { get; set; }
         public string Name { get; set; }
         public int Position { get; set; }
         public bool Presence { get; set; }
-        public bool Removed { get; set; }
         public string Symbol { get; set; }
     }
 

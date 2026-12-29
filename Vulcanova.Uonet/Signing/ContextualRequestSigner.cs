@@ -7,8 +7,8 @@ namespace Vulcanova.Uonet.Signing
     {
         private readonly string _context;
 
-        public ContextualRequestSigner(string fingerprint, string privateKey, string firebaseToken, string context) :
-            base(fingerprint, privateKey, firebaseToken)
+        public ContextualRequestSigner(string fingerprint, string privateKey, string context) :
+            base(fingerprint, privateKey)
         {
             _context = context;
         }

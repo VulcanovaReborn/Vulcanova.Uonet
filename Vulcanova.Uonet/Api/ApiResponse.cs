@@ -1,13 +1,5 @@
 namespace Vulcanova.Uonet.Api
 {
-    public class Envelope
-    {
-        public string RestURL { get; set; }
-        public int LoginId { get; set; }
-        public string UserLogin { get; set; }
-        public string UserName { get; set; }
-    }
-
     public class Status
     {
         public int Code { get; set; }

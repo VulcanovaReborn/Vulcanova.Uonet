@@ -4,11 +4,8 @@ namespace Vulcanova.Uonet.Api
 {
     public class UnexpectedApiResponseException : Exception
     {
-        public string Content { get; }
-
-        public UnexpectedApiResponseException(string content) : base("Unexpected API response")
+        public UnexpectedApiResponseException() : base("Unexpected API response")
         {
-            Content = content;
         }
     }
 }

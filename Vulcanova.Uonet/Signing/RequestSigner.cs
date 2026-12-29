@@ -9,13 +9,11 @@ namespace Vulcanova.Uonet.Signing
     {
         private readonly string _fingerprint;
         private readonly string _privateKey;
-        private readonly string _firebaseToken;
 
-        public RequestSigner(string fingerprint, string privateKey, string firebaseToken)
+        public RequestSigner(string fingerprint, string privateKey)
         {
             _fingerprint = fingerprint;
             _privateKey = privateKey;
-            _firebaseToken = firebaseToken;
         }
 
         public ValueTask<Dictionary<string, string>> CreateSignedHeaders(string fullUrl)
@@ -41,7 +39,6 @@ namespace Vulcanova.Uonet.Signing
                 AppName = Constants.AppName,
                 AppVersion = Constants.AppVersion,
                 CertificateId = _fingerprint,
-                FirebaseToken = _firebaseToken,
                 API = 1,
                 RequestId = Guid.NewGuid(),
                 Timestamp = DateTimeOffset.Now.ToUnixTimeMilliseconds(),

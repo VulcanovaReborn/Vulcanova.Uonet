@@ -30,8 +30,6 @@ namespace Vulcanova.Uonet.Api.MessageBox
         public Guid Owner { get; set; }
         public Guid GlobalKey { get; set; }
         public string Name { get; set; }
-        public string Group { get; set; }
-        public string Initials { get; set; }
         public int HasRead { get; set; }
     }
 }
